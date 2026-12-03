@@ -1,3 +1,7 @@
+> **Deprecated.** `eph-receive-privately-snap@0.1.0` is deprecated and replaced by [`eph-private-receive-snap@0.2.2`](https://github.com/siriusthemaster/eph-private-receive-snap) (npm: [`eph-private-receive-snap`](https://www.npmjs.com/package/eph-private-receive-snap), live at [https://eph.money/snap](https://eph.money/snap)).
+>
+> **Keys and receive addresses are not compatible with 0.2.2.** If you still have funds on a 0.1.0 one-time address from MetaMask Flask, withdraw them with this 0.1.0 Snap first. This repository stays public so you can do that.
+
 # Receive Privately by ephemeral
 
 A MetaMask Snap for private receiving on Ethereum with ERC-5564 stealth addresses (scheme 1, secp256k1 with view tags).
